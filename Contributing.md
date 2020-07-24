@@ -15,9 +15,9 @@ ___
 * Click the Setup button
 
 **NOTE: The decompilation doesn't work on Mac or Linux. You need Windows.**
-sTandalone uses tModLoader's code patcher. If you want to contribute to sTandalone, you will have to use this tool. We need to use a patches system, because we are not allowed to upload vanilla source code publicly. It also allows for relatively easy code maintenance. [Here's what the tool looks like](https://i.imgur.com/u9Yy1rl.png)
+tStandalone uses tModLoader's code patcher. If you want to contribute to tStandalone, you will have to use this tool. We need to use a patches system, because we are not allowed to upload vanilla source code publicly. It also allows for relatively easy code maintenance. [Here's what the tool looks like](https://i.imgur.com/u9Yy1rl.png)
 
-### Getting the sTandalone code for the first time
+### Getting the tStandalonecode for the first time
 ___
 1. Clone this repository
 2. Open setup.bat in the root folder
@@ -30,7 +30,7 @@ ___
     * src/decompiled/
     * src/Terraria/
     * src/tModLoader/
-6. To open up the sTandalone (tModLoader) workspace, navigate to solutions/ and open tModLoader.sln
+6. To open up the tStandalone (tModLoader) workspace, navigate to solutions/ and open tModLoader.sln
 
 ## Testing your Code
 If you are testing bug fixes, simply debugging the WindowsDebug configuration is all that is required. Note that when you launch tModLoader.sln, LinuxRelease will be selected, you have to switch this each time you launch tModLoader.sln.
