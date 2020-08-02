@@ -1,5 +1,5 @@
 ## IDE
-You will need an IDE to help develop tModLoader. We recommend Visual Studio.
+You will need an IDE to help develop tStandalone. We recommend Visual Studio.
 
 ## Code patcher
 ___
@@ -30,10 +30,11 @@ ___
     * src/decompiled/
     * src/Terraria/
     * src/tModLoader/
-6. To open up the tStandalone (tModLoader) workspace, navigate to solutions/ and open tModLoader.sln
+    * src/tStandalone/
+6. To open up the tStandalone workspace, navigate to solutions/ and open tStandalone.sln
 
 ## Testing your Code
-If you are testing bug fixes, simply debugging the WindowsDebug configuration is all that is required. Note that when you launch tModLoader.sln, LinuxRelease will be selected, you have to switch this each time you launch tModLoader.sln.
+If you are testing bug fixes, simply debugging the WindowsDebug configuration is all that is required. Note that when you launch tStandalone.sln, LinuxRelease will be selected, you have to switch this each time you launch tStandalone.sln.
 
 ### Keeping your code up-to-date
 ___
@@ -43,15 +44,15 @@ ___
    * You should verify that you now have the latest patches, located in patches/
 2. Open setup.bat in the root folder
 3. Click on 'Regenerate Source' (bottom right corner)
-   * After this process you can open solutions/tModLoader.sln as usual with the updated code
+   * After this process you can open solutions/tStandalone.sln as usual with the updated code
 
 ### Committing your changes
 ___
 1. Open setup.bat in the root folder
 2. Click on 'Diff x' where x is your workspace
-    * Your workspace is tModLoader 99% of the time. If it isn't, we imply you know what you're doing.
+    * Your workspace is tStandalone 99% of the time. If it isn't, we imply you know what you're doing.
 3. Create a new commit to commit the patches/ folder
-    * Before you push your commit, please check our [contribution article](https://github.com/tModLoader/tModLoader/blob/master/CONTRIBUTING.md). Thanks. (tModLoader wiki page)
+    * Before you push your commit, please check tModLoader's [contribution article](https://github.com/tModLoader/tModLoader/blob/master/CONTRIBUTING.md). Thanks.
 
 ### HELP! I accidentally committed on a wrong branch!
 Simply stash changes and checkout.
