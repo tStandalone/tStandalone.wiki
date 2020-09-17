@@ -17,7 +17,7 @@ ___
 **NOTE: The decompilation doesn't work on Mac or Linux. You need Windows.**
 tStandalone uses tModLoader's code patcher. If you want to contribute to tStandalone, you will have to use this tool. We need to use a patches system, because we are not allowed to upload vanilla source code publicly. It also allows for relatively easy code maintenance. [Here's what the tool looks like](https://i.imgur.com/u9Yy1rl.png)
 
-### Getting the tStandalonecode for the first time
+### Getting the tStandalone code for the first time
 ___
 1. Clone this repository
 2. Open setup.bat in the root folder
