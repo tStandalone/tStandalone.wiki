@@ -8,24 +8,21 @@ ___
 
 * [Install .NET Core 3.1 developer pack](https://dotnet.microsoft.com/download/visual-studio-sdks)
 
-* Revalidate steam files, or have "Terraria_v1.4.0.5.exe" and "TerrariaServer_v1.4.0.5.exe" present in the steam dir
-
 * Run the setup.bat
 
 * Click the Setup button
 
 **NOTE: The decompilation doesn't work on Mac or Linux. You need Windows.**
-tStandalone uses tModLoader's code patcher. If you want to contribute to tStandalone, you will have to use this tool. We need to use a patches system, because we are not allowed to upload vanilla source code publicly. It also allows for relatively easy code maintenance. [Here's what the tool looks like](https://i.imgur.com/u9Yy1rl.png)
 
-### Getting the tStandalone code for the first time
+tStandalone uses tModLoader's code patcher. If you want to contribute to tModLoader, you will have to use this tool. We need to use a patches system, because we are not allowed to upload vanilla source code publicly. It also allows for relatively easy code maintenance. [Here's what the tool looks like](https://i.imgur.com/u9Yy1rl.png)
+
+### Getting the tModLoader code for the first time
 ___
-1. Clone this repository
-2. Open setup.bat in the root folder
-    * If setup.bat won't open, you must unblock all the files in the cloned repository
-    * If you get an error that mentions File Cannot be Found, you might need to make sure `msbuild` is on your `PATH`. For a VS 2019 install, this should be in `C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin`, so add that to your `PATH`. If you don't know how to edit your `PATH`, google it. Make sure to restart setup.bat after editing your PATH for it to take effect.
-3. Select your vanilla Terraria.exe (must be vanilla) ([See example](https://i.imgur.com/MccGyvB.png)) Remember that this needs to be the 1.4.0.5 version of Terraria.
+1. Install Terraria. Note setup does not currently work for GoG versions of Terraria.
+2. Clone this repository
+3. Open setup.bat in the root folder
 4. Click on 'Setup' (top left button)
-    * **Warning:** decompilation can take several hours to complete depending on your hardware. It's also likely that your computer **completely freezes** during the process, mainly once it hits NPC.cs It is recommended that you enable the 'Single Decompile Thread' option ([See example](https://i.imgur.com/6mBbZnQ.png)) if you don't have very high end hardware. It's unwise to even attempt a decompile if you have less than 8 GB RAM. Having an SSD, powerful CPU and a high amount of RAM will significantly speed up the decompilation process.
+    * If asked, select your vanilla Terraria.exe (must be vanilla 1.4) from Steam. We recommend making a copy of both Terraria.exe and TerrariaServer.exe and renaming them Terraria_1.4.0.5.exe and TerrariaServer_1.4.0.5.exe, so that when Steam updates, you can still keep working on tStandalone.
 5. When decompilation is complete, verify that you have these folders:
     * src/decompiled/
     * src/Terraria/
@@ -52,7 +49,6 @@ ___
 2. Click on 'Diff x' where x is your workspace
     * Your workspace is tStandalone 99% of the time. If it isn't, we imply you know what you're doing.
 3. Create a new commit to commit the patches/ folder
-    * Before you push your commit, please check tModLoader's [contribution article](https://github.com/tModLoader/tModLoader/blob/master/CONTRIBUTING.md). Thanks.
 
 ### HELP! I accidentally committed on a wrong branch!
 Simply stash changes and checkout.
@@ -63,3 +59,6 @@ ___
     * Replace xxxx by branch name
     * Omit -b if not creating a new branch
 4. Run `git stash pop`
+
+## Further online assistance
+If you would like to contact us, it's best to join our [Discord server](https://discord.com/invite/qrZ4Bpz). Discord is a chat and voice application.
